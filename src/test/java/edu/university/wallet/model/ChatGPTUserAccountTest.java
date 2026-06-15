@@ -7,9 +7,13 @@ import java.math.BigDecimal;
 import java.time.LocalDateTime;
 import java.util.List;
 
-import static org.junit.jupiter.api.Assertions.*;
+import static org.junit.jupiter.api.Assertions.assertAll;
+import static org.junit.jupiter.api.Assertions.assertEquals;
+import static org.junit.jupiter.api.Assertions.assertFalse;
+import static org.junit.jupiter.api.Assertions.assertThrows;
+import static org.junit.jupiter.api.Assertions.assertTrue;
 
-class UserAccountTest {
+class ChatGPTUserAccountTest {
     @Test
     void constructorTrimsRequiredFieldsAndStartsEmpty() {
         UserAccount account = new UserAccount("  id-1  ", "  Full Name  ", "  email@example.com  ");

@@ -2,9 +2,10 @@ package edu.university.wallet.validation;
 
 import org.junit.jupiter.api.Test;
 
-import static org.junit.jupiter.api.Assertions.*;
+import static org.junit.jupiter.api.Assertions.assertFalse;
+import static org.junit.jupiter.api.Assertions.assertTrue;
 
-class EmailValidatorTest {
+class ChatGPTEmailValidatorTest {
     private final EmailValidator validator = new EmailValidator();
 
     @Test

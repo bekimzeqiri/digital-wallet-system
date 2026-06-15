@@ -12,7 +12,7 @@ import java.util.List;
 
 import static org.junit.jupiter.api.Assertions.*;
 
-class WalletServiceTest {
+class ChatGPTWalletServiceTest {
     private UserService userService;
     private WalletService walletService;
     private UserAccount sender;
